@@ -44,57 +44,58 @@
   <meta name="twitter:title" content="IV Treatments in Bengaluru | Miss Skin">
   <meta name="twitter:description" content="Doctor-screened intravenous care, planned around you. Assess first, then treat.">
 
-  <!-- Allowed external resource: Google Fonts (Cormorant Garamond, Manrope, Noto Sans Kannada) -->
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, Noto Sans Kannada -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- =========================================================================
-       STYLES (Clinical Luxury Design System — Tokens First)
+       STYLES (Editorial Atelier Design System — Tokens First)
        ========================================================================= -->
   <style>
     :root {
-      /* Core Palette Tokens (ONLY these hues and their tints/shades) */
-      --ink: #071615;
-      --midnight: #0E2A2B;
-      --pearl: #F6F3EC;
-      --mist: #DCE7E3;
-      --champagne: #C9AE74;
-      --aqua: #8CC5BD;
+      /* Core Palette Tokens: Obsidian Slate, Warm Charcoal, Alabaster, Mineral Stone, Burnished Bronze, Botanical Sage */
+      --ink: #181A1B;
+      --midnight: #242628;
+      --pearl: #FAF8F5;
+      --mist: #EFECE6;
+      --champagne: #8B5E3C;
+      --sand: #D6BC96;
+      --aqua: #5C736B;
 
-      /* Tints & Alpha Variants derived strictly from the 6 tokens */
-      --ink-90: rgba(7, 22, 21, 0.90);
-      --ink-75: rgba(7, 22, 21, 0.75);
-      --ink-60: rgba(7, 22, 21, 0.60);
-      --ink-15: rgba(7, 22, 21, 0.15);
-      --midnight-85: rgba(14, 42, 43, 0.85);
-      --midnight-70: rgba(14, 42, 43, 0.70);
-      --midnight-15: rgba(14, 42, 43, 0.15);
-      --pearl-90: rgba(246, 243, 236, 0.90);
-      --pearl-75: rgba(246, 243, 236, 0.75);
-      --pearl-15: rgba(246, 243, 236, 0.15);
-      --pearl-08: rgba(246, 243, 236, 0.08);
-      --mist-60: rgba(220, 231, 227, 0.60);
-      --champagne-30: rgba(201, 174, 116, 0.30);
-      --champagne-20: rgba(201, 174, 116, 0.20);
-      --champagne-12: rgba(201, 174, 116, 0.12);
-      --aqua-35: rgba(140, 197, 189, 0.35);
-      --aqua-15: rgba(140, 197, 189, 0.15);
+      /* Tints & Alpha Variants derived strictly from the palette */
+      --ink-90: rgba(24, 26, 27, 0.90);
+      --ink-75: rgba(24, 26, 27, 0.75);
+      --ink-60: rgba(24, 26, 27, 0.60);
+      --ink-15: rgba(24, 26, 27, 0.14);
+      --midnight-85: rgba(36, 38, 40, 0.85);
+      --midnight-70: rgba(36, 38, 40, 0.70);
+      --midnight-15: rgba(36, 38, 40, 0.15);
+      --pearl-90: rgba(250, 248, 245, 0.90);
+      --pearl-75: rgba(250, 248, 245, 0.75);
+      --pearl-15: rgba(250, 248, 245, 0.15);
+      --pearl-08: rgba(250, 248, 245, 0.08);
+      --mist-60: rgba(239, 236, 230, 0.65);
+      --champagne-30: rgba(139, 94, 60, 0.30);
+      --champagne-20: rgba(139, 94, 60, 0.20);
+      --champagne-12: rgba(139, 94, 60, 0.10);
+      --aqua-35: rgba(92, 115, 107, 0.35);
+      --aqua-15: rgba(92, 115, 107, 0.15);
 
       /* Typography */
-      --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-      --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-kn: 'Noto Sans Kannada', 'Manrope', sans-serif;
+      --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-kn: 'Noto Sans Kannada', 'Plus Jakarta Sans', sans-serif;
 
-      /* Radii & Spacing */
-      --radius-md: 12px;
-      --radius-lg: 16px;
+      /* Radii & Spacing (tailored architectural corners) */
+      --radius-md: 6px;
+      --radius-lg: 10px;
       --container-max: 1180px;
       --gutter: clamp(18px, 4vw, 40px);
-      --section-pad: clamp(56px, 8vw, 104px);
+      --section-pad: clamp(56px, 8vw, 100px);
       --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
-      --shadow-deep: 0 24px 60px rgba(7, 22, 21, 0.45);
-      --shadow-soft: 0 12px 32px rgba(7, 22, 21, 0.08);
+      --shadow-deep: 0 24px 56px rgba(24, 26, 27, 0.22);
+      --shadow-soft: 0 10px 28px rgba(24, 26, 27, 0.06);
     }
 
     /* Reset & Base */
@@ -200,10 +201,10 @@
       text-transform: uppercase;
       margin: 0 0 14px;
     }
-    .surface-dark .eyebrow,
-    .hero .eyebrow { color: var(--champagne); }
+    .surface-dark .eyebrow { color: var(--sand); }
+    .hero .eyebrow,
     .surface-light .eyebrow,
-    .surface-mist .eyebrow { color: var(--midnight); }
+    .surface-mist .eyebrow { color: var(--champagne); }
 
     h1, h2, h3 {
       font-family: var(--font-display);
@@ -267,21 +268,21 @@
     .btn:disabled { opacity: 0.6; cursor: not-allowed; }
 
     .btn-primary-dark {
-      background-color: var(--champagne);
+      background-color: var(--sand);
       color: var(--ink);
     }
     .btn-primary-dark:hover:not(:disabled) {
-      background-color: #d6be88;
+      background-color: #e2cca8;
       transform: translateY(-1px);
     }
     .btn-secondary-dark {
       background-color: transparent;
       color: var(--pearl);
-      border-color: var(--champagne-30);
+      border-color: rgba(214, 188, 150, 0.35);
     }
     .btn-secondary-dark:hover:not(:disabled) {
-      border-color: var(--champagne);
-      background-color: var(--champagne-12);
+      border-color: var(--sand);
+      background-color: rgba(214, 188, 150, 0.12);
     }
 
     .btn-primary-light {
@@ -432,24 +433,17 @@
       .mobile-menu-btn { display: none; }
     }
 
-    /* Hero Section + 3D Canvas */
+    /* Hero Section — Sunlit Editorial Atelier */
     .hero {
       position: relative;
       min-height: calc(100svh - 70px);
       display: flex;
       align-items: center;
-      background: radial-gradient(circle at 72% 28%, var(--midnight) 0%, var(--ink) 78%);
-      color: var(--pearl);
+      background: linear-gradient(180deg, var(--pearl) 0%, #F2EEE7 100%);
+      color: var(--ink);
       overflow: hidden;
-      padding-block: clamp(44px, 6vw, 84px);
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at center, transparent 48%, rgba(7, 22, 21, 0.72) 100%);
-      pointer-events: none;
-      z-index: 2;
+      padding-block: clamp(40px, 6vw, 80px);
+      border-bottom: 1px solid var(--ink-15);
     }
     .hero-grid {
       position: relative;
@@ -463,7 +457,7 @@
       max-width: 640px;
     }
     .hero-subline {
-      color: var(--pearl-90);
+      color: var(--ink-75);
       font-size: clamp(16px, 1.25vw + 12px, 19px);
       margin: 0 0 24px;
       max-width: 54ch;
@@ -471,26 +465,45 @@
     .hero-chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
       list-style: none;
       padding: 0;
       margin: 0 0 28px;
     }
     .hero-chips li {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--pearl);
-      background: var(--midnight-70);
-      border: 1px solid var(--champagne-30);
-      padding: 6px 14px;
-      border-radius: 999px;
-      backdrop-filter: blur(8px);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      background: var(--mist);
+      border: 1px solid var(--ink-15);
+      padding: 6px 12px;
+      border-radius: 4px;
     }
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
       align-items: center;
+    }
+    .hero .btn-primary-dark {
+      background-color: var(--ink);
+      color: var(--pearl);
+    }
+    .hero .btn-primary-dark:hover:not(:disabled) {
+      background-color: var(--midnight);
+    }
+    .hero .btn-secondary-dark {
+      color: var(--ink);
+      border-color: var(--ink-15);
+      background-color: transparent;
+    }
+    .hero .btn-secondary-dark:hover:not(:disabled) {
+      border-color: var(--ink);
+      background-color: var(--mist);
+    }
+    .hero .ba-hint {
+      color: var(--ink-75);
     }
     .hero-video-wrap {
       width: 100%;
@@ -680,7 +693,7 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: var(--champagne);
+      background: var(--sand);
       flex-shrink: 0;
     }
     @media (min-width: 768px) {
@@ -1065,7 +1078,7 @@
       font-size: 1.65rem;
       font-weight: 600;
       line-height: 1;
-      color: var(--champagne);
+      color: var(--sand);
       flex-shrink: 0;
       min-width: 28px;
     }
@@ -1430,7 +1443,7 @@
       align-items: center;
       gap: 10px;
       margin-bottom: 14px;
-      color: var(--champagne);
+      color: var(--sand);
       font-size: 13px;
       font-weight: 600;
       letter-spacing: 0.08em;
@@ -1466,15 +1479,15 @@
       margin-top: 18px;
       font-size: 14px;
       font-weight: 600;
-      color: var(--champagne);
+      color: var(--sand);
       text-decoration: none;
-      border-bottom: 1px solid var(--champagne-30);
+      border-bottom: 1px solid rgba(214, 188, 150, 0.35);
       padding-bottom: 3px;
       transition: gap 0.25s var(--ease-calm), border-color 0.25s ease;
     }
     .suitability-cta-link:hover {
       gap: 12px;
-      border-bottom-color: var(--champagne);
+      border-bottom-color: var(--sand);
     }
     .disclaimer-text {
       font-size: 13px;
@@ -1545,18 +1558,18 @@
       transition: border-color 0.3s var(--ease-calm), transform 0.3s var(--ease-calm);
     }
     .cross-card:hover {
-      border-color: var(--champagne);
+      border-color: var(--sand);
       transform: translateY(-2px);
     }
     .cross-card-icon {
-      color: var(--champagne);
+      color: var(--sand);
       width: 28px;
       height: 28px;
     }
     .cross-card-link {
       font-size: 14px;
       font-weight: 600;
-      color: var(--aqua);
+      color: var(--sand);
       display: inline-flex;
       align-items: center;
       gap: 6px;
@@ -1707,7 +1720,7 @@
       font-size: 12px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--champagne);
+      color: var(--sand);
       margin: 12px 0;
     }
     .footer-links {
@@ -1774,9 +1787,9 @@
       cursor: pointer;
     }
     .mobile-bar .mobile-bar-wa {
-      background: var(--champagne);
+      background: var(--sand);
       color: var(--ink);
-      border-color: var(--champagne);
+      border-color: var(--sand);
     }
     @media (min-width: 1024px) {
       .mobile-bar { display: none !important; }
