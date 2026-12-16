@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/iv-lp.html" },
+    { "source": "/iv-lp", "destination": "/iv-lp.html" }
+  ]
+}
