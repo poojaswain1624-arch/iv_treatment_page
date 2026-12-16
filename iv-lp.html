@@ -54,33 +54,33 @@
        ========================================================================= -->
   <style>
     :root {
-      /* Core Palette Tokens: Obsidian Slate, Warm Charcoal, Alabaster, Mineral Stone, Burnished Bronze, Botanical Sage */
-      --ink: #181A1B;
-      --midnight: #242628;
-      --pearl: #FAF8F5;
-      --mist: #EFECE6;
-      --champagne: #8B5E3C;
-      --sand: #D6BC96;
-      --aqua: #5C736B;
+      /* Core Palette Tokens: Option 1 — Champagne Travertine & Deep Espresso */
+      --ink: #1E1916;
+      --midnight: #2A231F;
+      --pearl: #F7F4EE;
+      --mist: #EAE4D9;
+      --champagne: #8C5332;
+      --sand: #DEC5A4;
+      --aqua: #5D6B58;
 
       /* Tints & Alpha Variants derived strictly from the palette */
-      --ink-90: rgba(24, 26, 27, 0.90);
-      --ink-75: rgba(24, 26, 27, 0.75);
-      --ink-60: rgba(24, 26, 27, 0.60);
-      --ink-15: rgba(24, 26, 27, 0.14);
-      --midnight-85: rgba(36, 38, 40, 0.85);
-      --midnight-70: rgba(36, 38, 40, 0.70);
-      --midnight-15: rgba(36, 38, 40, 0.15);
-      --pearl-90: rgba(250, 248, 245, 0.90);
-      --pearl-75: rgba(250, 248, 245, 0.75);
-      --pearl-15: rgba(250, 248, 245, 0.15);
-      --pearl-08: rgba(250, 248, 245, 0.08);
-      --mist-60: rgba(239, 236, 230, 0.65);
-      --champagne-30: rgba(139, 94, 60, 0.30);
-      --champagne-20: rgba(139, 94, 60, 0.20);
-      --champagne-12: rgba(139, 94, 60, 0.10);
-      --aqua-35: rgba(92, 115, 107, 0.35);
-      --aqua-15: rgba(92, 115, 107, 0.15);
+      --ink-90: rgba(30, 25, 22, 0.90);
+      --ink-75: rgba(30, 25, 22, 0.75);
+      --ink-60: rgba(30, 25, 22, 0.60);
+      --ink-15: rgba(30, 25, 22, 0.14);
+      --midnight-85: rgba(42, 35, 31, 0.85);
+      --midnight-70: rgba(42, 35, 31, 0.70);
+      --midnight-15: rgba(42, 35, 31, 0.15);
+      --pearl-90: rgba(247, 244, 238, 0.90);
+      --pearl-75: rgba(247, 244, 238, 0.75);
+      --pearl-15: rgba(247, 244, 238, 0.15);
+      --pearl-08: rgba(247, 244, 238, 0.08);
+      --mist-60: rgba(234, 228, 217, 0.68);
+      --champagne-30: rgba(140, 83, 50, 0.30);
+      --champagne-20: rgba(140, 83, 50, 0.20);
+      --champagne-12: rgba(140, 83, 50, 0.10);
+      --aqua-35: rgba(93, 107, 88, 0.35);
+      --aqua-15: rgba(93, 107, 88, 0.15);
 
       /* Typography */
       --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
@@ -94,8 +94,8 @@
       --gutter: clamp(18px, 4vw, 40px);
       --section-pad: clamp(56px, 8vw, 100px);
       --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
-      --shadow-deep: 0 24px 56px rgba(24, 26, 27, 0.22);
-      --shadow-soft: 0 10px 28px rgba(24, 26, 27, 0.06);
+      --shadow-deep: 0 24px 56px rgba(30, 25, 22, 0.24);
+      --shadow-soft: 0 10px 28px rgba(30, 25, 22, 0.07);
     }
 
     /* Reset & Base */
@@ -439,7 +439,7 @@
       min-height: calc(100svh - 70px);
       display: flex;
       align-items: center;
-      background: linear-gradient(180deg, var(--pearl) 0%, #F2EEE7 100%);
+      background: linear-gradient(180deg, var(--pearl) 0%, #EFE9DE 100%);
       color: var(--ink);
       overflow: hidden;
       padding-block: clamp(40px, 6vw, 80px);
@@ -749,16 +749,16 @@
        SCOPED SECTION: .iv-intro ("What are IV treatments?")
        ===================================================================== */
     .iv-intro {
-      --iv-bg: var(--pearl, #FAF8F5);
-      --iv-surface: #FFFFFF;
-      --iv-stone: var(--mist, #EFECE6);
-      --iv-ink: var(--ink, #181A1B);
-      --iv-muted: var(--ink-75, rgba(24, 26, 27, 0.75));
-      --iv-copper: var(--champagne, #8B5E3C);
-      --iv-sage: var(--aqua, #5C736B);
-      --iv-border: rgba(24, 26, 27, 0.12);
+      --iv-bg: var(--pearl, #F7F4EE);
+      --iv-surface: #FFFDF9;
+      --iv-stone: var(--mist, #EAE4D9);
+      --iv-ink: var(--ink, #1E1916);
+      --iv-muted: var(--ink-75, rgba(30, 25, 22, 0.75));
+      --iv-copper: var(--champagne, #8C5332);
+      --iv-sage: var(--aqua, #5D6B58);
+      --iv-border: rgba(30, 25, 22, 0.12);
       --iv-radius: 10px;
-      --iv-shadow: 0 2px 6px rgba(24, 26, 27, 0.04), 0 18px 40px rgba(24, 26, 27, 0.07);
+      --iv-shadow: 0 2px 6px rgba(30, 25, 22, 0.04), 0 18px 40px rgba(30, 25, 22, 0.08);
       --iv-ease: cubic-bezier(0.22, 1, 0.36, 1);
       color: var(--iv-ink);
       overflow-x: clip;
