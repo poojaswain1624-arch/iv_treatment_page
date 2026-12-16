@@ -1639,8 +1639,8 @@
       margin: 20px 0 14px;
     }
     .suitability-panel {
-      background: rgba(14, 42, 43, 0.55);
-      border: 1px solid var(--champagne-20);
+      background: rgba(30, 25, 22, 0.72);
+      border: 1px solid rgba(222, 197, 164, 0.22);
       border-radius: var(--radius-md);
       padding: 22px 24px;
     }
@@ -1750,35 +1750,46 @@
       margin-top: 32px;
     }
     .cross-card {
-      background: var(--ink-75);
-      border: 1px solid var(--champagne-30);
-      border-radius: var(--radius-lg);
+      background: #FFFDF9;
+      border: 1px solid var(--ink-15);
+      border-radius: 14px;
       padding: 26px;
-      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-soft);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 18px;
+      align-items: flex-start;
+      gap: 20px;
       text-decoration: none;
-      color: var(--pearl);
-      transition: border-color 0.3s var(--ease-calm), transform 0.3s var(--ease-calm);
+      color: var(--ink);
+      transition: border-color 0.3s var(--ease-calm), transform 0.3s var(--ease-calm), box-shadow 0.3s var(--ease-calm);
     }
     .cross-card:hover {
-      border-color: var(--sand);
+      border-color: var(--champagne);
       transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(30, 25, 22, 0.10);
     }
     .cross-card-icon {
-      color: var(--sand);
-      width: 28px;
-      height: 28px;
+      color: var(--champagne);
+      width: 26px;
+      height: 26px;
     }
     .cross-card-link {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
-      color: var(--sand);
+      color: var(--ink);
+      border: 1px solid var(--aqua);
+      border-radius: 999px;
+      padding: 8px 18px;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      transition: background-color 0.25s var(--ease-calm), color 0.25s var(--ease-calm);
+    }
+    .cross-card:hover .cross-card-link {
+      background: var(--ink);
+      color: var(--pearl);
+      border-color: var(--ink);
     }
     @media (min-width: 768px) {
       .cross-sell-grid { grid-template-columns: repeat(3, 1fr); }
@@ -2527,7 +2538,19 @@
       </div>
     </section>
 
-    <!-- 9. DOCTOR CARD (hidden until CLAIMS.showDoctorCard = true) -->
+    <!-- 9. EXPLORE MORE AT MISS SKIN (Light — excludes IV) -->
+    <section class="section surface-light" id="explore-more">
+      <div class="container">
+        <p class="eyebrow" data-i18n="exploreEyebrow">OTHER SERVICES</p>
+        <h2 data-i18n="exploreTitle">Explore more at Miss Skin</h2>
+        <p class="lead" style="color: var(--ink-75);" data-i18n="exploreSub">
+          Looking for another dermatology or aesthetic service at our Bengaluru clinics?
+        </p>
+        <div class="cross-sell-grid" id="cross-sell-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. DOCTOR CARD (hidden until CLAIMS.showDoctorCard = true) -->
     <section class="section surface-mist" id="doctor-section" hidden>
       <div class="container">
         <p class="eyebrow" data-i18n="docEyebrow">SUPERVISING DOCTOR</p>
@@ -2550,24 +2573,12 @@
       </div>
     </section>
 
-    <!-- 12. FAQ ACCORDION (Pearl) -->
-    <section class="section surface-light" id="faq">
+    <!-- 12. FAQ ACCORDION (Mist) -->
+    <section class="section surface-mist" id="faq">
       <div class="container">
         <p class="eyebrow" data-i18n="faqEyebrow">QUESTIONS</p>
         <h2 data-i18n="faqTitle">Frequently asked questions</h2>
         <div class="faq-list" id="faq-list"></div>
-      </div>
-    </section>
-
-    <!-- 13. EXPLORE MORE AT MISS SKIN (Midnight — excludes IV) -->
-    <section class="section surface-dark" id="explore-more">
-      <div class="container">
-        <p class="eyebrow" data-i18n="exploreEyebrow">OTHER SERVICES</p>
-        <h2 data-i18n="exploreTitle">Explore more at Miss Skin</h2>
-        <p class="lead" style="color: var(--pearl-75);" data-i18n="exploreSub">
-          Looking for another dermatology or aesthetic service at our Bengaluru clinics?
-        </p>
-        <div class="cross-sell-grid" id="cross-sell-grid"></div>
       </div>
     </section>
 
@@ -3636,9 +3647,9 @@
               '<div>' +
               (ICONS[svc.id] || "") +
               '<h3 style="margin: 14px 0 8px;">' + svc.name + '</h3>' +
-              '<p style="margin:0; font-size:14px; color:var(--pearl-75);">' + desc + '</p>' +
+              '<p style="margin:0; font-size:14px; color:var(--ink-75);">' + desc + '</p>' +
               '</div>' +
-              '<span class="cross-card-link">' + I18n.t("learnMore") + ' &rarr;</span>';
+              '<span class="cross-card-link">' + I18n.t("learnMore") + '</span>';
             a.addEventListener("click", () => {
               Analytics.push("cross_sell_click", { target: svc.id });
             });
