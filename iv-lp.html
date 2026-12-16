@@ -325,7 +325,7 @@
       flex-shrink: 0;
     }
     .brand-logo-img {
-      height: 32px;
+      height: clamp(32px, 6vw, 44px);
       width: auto;
       object-fit: contain;
     }
@@ -1780,6 +1780,45 @@
     }
     @media (min-width: 1024px) {
       .mobile-bar { display: none !important; }
+    }
+
+    /* Responsive Polish: 360px-1440px Mobile & Desktop */
+    .booking-grid > *,
+    .procedure-body-grid > *,
+    .screening-grid > *,
+    .stages-video-layout > *,
+    .suitability-card > * {
+      min-width: 0;
+    }
+    .clinic-details-card,
+    .footer-links {
+      overflow-wrap: anywhere;
+    }
+    .stages-list {
+      scrollbar-width: none;
+    }
+    .stages-list::-webkit-scrollbar {
+      display: none;
+    }
+    @media (max-width: 420px) {
+      .header-inner { gap: 8px; min-height: 62px; }
+      .header-actions { gap: 6px; }
+      .lang-btn { padding: 5px 8px; font-size: 11px; }
+      .hero-compare-wrap { max-width: 320px; }
+    }
+    @media (max-width: 639px) {
+      .hero-actions .btn,
+      #main-submit-btn,
+      .clinic-details-card .btn {
+        width: 100%;
+      }
+      .hero {
+        min-height: auto;
+        padding-block: 36px 44px;
+      }
+      .footer {
+        padding-bottom: calc(88px + env(safe-area-inset-bottom));
+      }
     }
 
     /* Native Lightbox Dialog */
@@ -3390,6 +3429,23 @@
 
       renderStages();
       window.addEventListener("ms:langchange", renderStages);
+
+      if (stagesList && dotsEl) {
+        let scrollTick = false;
+        stagesList.addEventListener("scroll", () => {
+          if (scrollTick || window.innerWidth >= 960) return;
+          scrollTick = true;
+          requestAnimationFrame(() => {
+            const firstItem = stagesList.querySelector(".stage-item");
+            if (firstItem) {
+              const stepW = firstItem.offsetWidth + 14;
+              const idx = Math.min(PAGE.visitStages.length - 1, Math.max(0, Math.round(stagesList.scrollLeft / stepW)));
+              if (idx !== activeStage) setActiveStage(idx);
+            }
+            scrollTick = false;
+          });
+        }, { passive: true });
+      }
 
       /* Video Consent Gate */
       function buildVideoPlayer(targetShell) {
